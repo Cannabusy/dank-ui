@@ -1,0 +1,10 @@
+C:\Users\canna\Desktop\Workspace\dank-api\native\dank-egui-template\target\release\build\arboard/56ea71ad3a8b2726\out\arboard-56ea71ad3a8b2726.d: C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\canna\Desktop\Workspace\dank-api\native\dank-egui-template\target\release\build\arboard/56ea71ad3a8b2726\out\libarboard-56ea71ad3a8b2726.rlib: C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\canna\Desktop\Workspace\dank-api\native\dank-egui-template\target\release\build\arboard/56ea71ad3a8b2726\out\libarboard-56ea71ad3a8b2726.rmeta: C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs
+
+C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\lib.rs:
+C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\common.rs:
+C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\mod.rs:
+C:\Users\canna\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\arboard-3.7.0\src\platform\windows.rs:
