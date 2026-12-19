@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = ["crates/dank-ui", "crates/dank-dx11", "crates/eft"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+egui = "0.31"
+dank-ui = { path = "crates/dank-ui" }
+dank-dx11 = { path = "crates/dank-dx11" }
+
+[profile.release]
+panic = "unwind"
+lto = "thin"
+codegen-units = 1
+opt-level = 3
+strip = "symbols"

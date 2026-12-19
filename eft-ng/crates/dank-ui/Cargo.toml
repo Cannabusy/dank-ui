@@ -1,0 +1,17 @@
+[package]
+name = "dank-ui"
+description = "Backend-agnostic Rust/egui GUI API porting the DankLoader design system (5 strain themes, neon pills, reactive cards, toggles, sliders, keybinds, overlays, and custom window shell)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["bundled-fonts", "png-loader"]
+# Embeds Bungee, NotoSans-Medium, and NotoSans-Bold directly into the binary.
+bundled-fonts = []
+# Lightweight built-in PNG decoder helper for splash images, icons, and background layers.
+png-loader = ["dep:png"]
+
+[dependencies]
+egui = { workspace = true }
+png = { version = "0.18", optional = true }
