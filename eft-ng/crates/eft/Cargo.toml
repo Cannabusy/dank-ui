@@ -12,12 +12,17 @@ dank-ui = { workspace = true }
 dank-dx11 = { workspace = true, default-features = false }
 egui = { workspace = true }
 parking_lot = "0.12"
+p256 = { version = "0.13", features = ["ecdsa"] }
+base64 = "0.22"
+getrandom = "0.2"
 
 [dependencies.windows]
 version = "0.58"
 features = [
     "Win32_Foundation",
+    "Win32_System_Diagnostics_Debug",
     "Win32_Storage_FileSystem",
+    "Win32_System_Environment",
     "Win32_System_LibraryLoader",
     "Win32_System_Memory",
     "Win32_System_SystemServices",

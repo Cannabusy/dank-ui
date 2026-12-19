@@ -3,3 +3,7 @@
 *.exp
 *.lib
 !.cargo/config.toml
+
+# Secrets
+.env
+

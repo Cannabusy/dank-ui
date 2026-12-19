@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/dank-ui", "crates/dank-dx11", "crates/eft"]
+members = ["crates/dank-ui", "crates/dank-dx11", "crates/eft", "crates/venice"]
 
 [workspace.package]
 version = "0.1.0"
